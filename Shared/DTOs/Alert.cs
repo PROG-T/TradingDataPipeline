@@ -1,5 +1,4 @@
-﻿
-namespace Shared.Models
+﻿namespace Shared.DTOs
 {
     public class Alert
     {

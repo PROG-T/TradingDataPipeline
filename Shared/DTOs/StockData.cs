@@ -1,11 +1,7 @@
-﻿
-
-
-namespace Shared.Models
+﻿namespace Shared.DTOs
 {
     public class StockData
     {
-        public int Id { get; set; }
 
         public string Symbol { get; set; } = string.Empty;
 
